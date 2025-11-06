@@ -1,0 +1,21 @@
+function login() {
+    const username = document.getElementById('username').value.trim();
+    if (username) {
+        localStorage.setItem('username', username);
+        window.location.href = 'profile.html';
+    } else {
+        alert('Введите имя!');
+    }
+}
+
+window.onload = function() {
+    const welcome = document.getElementById('welcome');
+    if (welcome) {
+        const name = localStorage.getItem('username') || 'Волонтёр';
+        welcome.textContent = Добро пожаловать, ${name}!;
+    }
+}
+
+function markProject(projectName) {
+    alert(Вы отметились в проекте: ${projectName}!);
+}

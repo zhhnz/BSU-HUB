@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Профиль | BSU Hub</title>
+</head>
+<body>
+<div class="container">
+    <h1 id="welcome"></h1>
+    <p>Ваш личный профиль волонтёра</p>
+    <a class="btn" href="projects.html">Посмотреть проекты</a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
